@@ -1,10 +1,51 @@
-# s21carloader
+<p align="center">
+  <img src="assets/banner.png" alt="s21carloader">
+</p>
 
-![s21carloader](assets/banner.png)
+<p align="center">
+  Add-on car loader for the <b>Vodka</b> and <b>LarpMoreBetter</b> launchers.<br>
+  Chargeur de voitures add-on pour les launchers <b>Vodka</b> et <b>LarpMoreBetter</b>.
+</p>
 
-Add-on car loader for the **Vodka** and **LarpMoreBetter** launchers.
+<p align="center">
+  <a href="../../releases/download/s21carloader-v1.1/s21carloader-1.1.zip"><img src="assets/btn_download.png" height="44" alt="Download s21carloader"></a>
+</p>
+<p align="center">
+  <a href="#install"><img src="assets/btn_install_en.png" height="44" alt="How to install"></a>
+  <a href="#installation"><img src="assets/btn_install_fr.png" height="44" alt="Comment installer"></a>
+  <a href="#use"><img src="assets/btn_use_en.png" height="44" alt="How to use"></a>
+  <a href="#utilisation"><img src="assets/btn_use_fr.png" height="44" alt="Utilisation"></a>
+</p>
 
-[English](#english) · [Français](#français) · [Cars / Voitures](#cars--voitures)
+## Cars / Voitures
+
+Each car needs the latest **s21carloader**: extract the car's zip into the launcher's folder, like the loader.<br>
+Chaque voiture a besoin de la dernière version de **s21carloader** : extrais le zip de la voiture dans le dossier du launcher, comme le chargeur.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/cars/205evo2_front.jpg" alt="Peugeot 205 Turbo 16 Evo 2"><br>
+      <b>Peugeot 205 Turbo 16 Evo 2</b><br>
+      Spawn name / Nom : <code>205evo2</code><br><br>
+      <a href="../../releases/download/205evo2-v1.0/205evo2-1.0.zip"><img src="assets/btn_car_download.png" height="40" alt="Download the 205"></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="assets/cars/golfgti_front.jpg" alt="Volkswagen Golf GTI 1983"><br>
+      <b>Volkswagen Golf GTI 1983</b><br>
+      Spawn name / Nom : <code>golfgti</code><br><br>
+      <a href="../../releases/download/golfgti-v1.0/golfgti-1.0.zip"><img src="assets/btn_car_download.png" height="40" alt="Download the Golf"></a>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary>More pictures / Plus d'images</summary>
+  <p align="center">
+    <img src="assets/cars/205evo2_rear.jpg" width="49%" alt="Peugeot 205 Turbo 16, rear">
+    <img src="assets/cars/golfgti_rear.jpg" width="49%" alt="Volkswagen Golf GTI, rear">
+  </p>
+</details>
 
 ---
 
@@ -32,7 +73,7 @@ Add-on car loader for the **Vodka** and **LarpMoreBetter** launchers.
    <launcher>\mods\s21carloader.dll
    <launcher>\mods\s21carloader\s21build.exe
    ```
-3. Download one or more cars (see [Cars](#cars--voitures)) and extract them the same way:
+3. Download one or more cars (see [Cars](#cars--voitures), at the top) and extract them the same way:
    ```
    <launcher>\mods\golfgti.dll
    <launcher>\mods\golfgti\...
@@ -89,7 +130,7 @@ A car is a switch `<car>.dll` (an empty DLL) and a folder `<car>\` holding `s21c
    <launcher>\mods\s21carloader.dll
    <launcher>\mods\s21carloader\s21build.exe
    ```
-3. Télécharge une ou plusieurs voitures (voir [Voitures](#cars--voitures)) et extrais-les de la même façon :
+3. Télécharge une ou plusieurs voitures (voir [Voitures](#cars--voitures), en haut) et extrais-les de la même façon :
    ```
    <launcher>\mods\golfgti.dll
    <launcher>\mods\golfgti\...
@@ -121,29 +162,6 @@ Supprime `mods\s21carloader.dll`, le dossier `mods\s21carloader`, et pour chaque
 Une voiture, c'est un interrupteur `<voiture>.dll` (une DLL vide) et un dossier `<voiture>\` qui contient `s21car.json` et les fichiers de la voiture : modèles, fiches, sa part des listes communes, et des retouches de textures si besoin. Les fichiers qui partent d'un fichier du jeu ne contiennent que les changements (`S21DIFF1`, `S21PTCH1`). Le chargeur les reconstruit à partir du jeu du joueur, donc un paquet de voiture ne contient jamais les données du jeu.
 
 ---
-
-## Cars / Voitures
-
-Each car needs the latest **s21carloader**. Extract the car's zip into the launcher's folder, like the loader.
-Chaque voiture a besoin de la dernière version de **s21carloader**. Extrais le zip de la voiture dans le dossier du launcher, comme le chargeur.
-
-### Peugeot 205 Turbo 16 Evo 2
-
-<p>
-  <img src="assets/cars/205evo2_front.jpg" width="49%" alt="Peugeot 205 Turbo 16, front">
-  <img src="assets/cars/205evo2_rear.jpg" width="49%" alt="Peugeot 205 Turbo 16, rear">
-</p>
-
-Spawn name / Nom : `205evo2` · Download / Téléchargement : **[205evo2-1.0.zip](../../releases/download/205evo2-v1.0/205evo2-1.0.zip)**
-
-### Volkswagen Golf GTI 1983
-
-<p>
-  <img src="assets/cars/golfgti_front.jpg" width="49%" alt="Volkswagen Golf GTI, front">
-  <img src="assets/cars/golfgti_rear.jpg" width="49%" alt="Volkswagen Golf GTI, rear">
-</p>
-
-Spawn name / Nom : `golfgti` · Download / Téléchargement : **[golfgti-1.0.zip](../../releases/download/golfgti-v1.0/golfgti-1.0.zip)**
 
 ---
 
