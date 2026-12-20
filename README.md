@@ -1,5 +1,7 @@
 # s21carloader
 
+![s21carloader](assets/banner.png)
+
 Add-on car loader for the **Vodka** and **LarpMoreBetter** launchers.
 
 [English](#english) · [Français](#français) · [Cars / Voitures](#cars--voitures)
