@@ -1,0 +1,16 @@
+[package]
+name = "s21build"
+version = "5.0.0"
+edition = "2021"
+description = "Builds the patches that s21carloader serves to the game"
+license = "MIT"
+
+[workspace]
+exclude = ["vicerpf-core"]
+
+[dependencies]
+vicerpf-core = { path = "vicerpf-core" }
+anyhow = "1"
+serde_json = "1"
+flate2 = "1"
+

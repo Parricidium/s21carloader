@@ -32,7 +32,7 @@
 | sha2 0.10.9 | MIT OR Apache-2.0 |
 | simd-adler32 0.3.10 | MIT |
 | typenum 1.20.1 | MIT OR Apache-2.0 |
-| vicerpf-core 0.2.1 | MIT |
+| vicerpf-core 0.2.1 (copy with changes, in `src/builder/vicerpf-core`) | MIT |
 | zlib-rs 0.6.9 | Zlib |
 | zmij 1.0.23 | MIT |
 

@@ -113,6 +113,16 @@ Delete `mods\s21carloader.dll`, the `mods\s21carloader` folder, and each car's `
 
 A car is a switch `<car>.dll` (an empty DLL) and a folder `<car>\` holding `s21car.json` and the car's files: models, sheets, its parts of the shared lists, and optional texture patches. Files that start from one of the game's own files carry only the changes (`S21DIFF1`, `S21PTCH1`). The loader rebuilds them from the player's game, so a car package never contains the game's data.
 
+### Build from source
+
+The source is in [`src/`](src):
+- `src/loader/`: `s21carloader.dll` and the per-car switch, in C. Build them with MinGW-w64 GCC:
+  - `gcc -O2 -Wall -Wextra -shared -static -o s21carloader.dll s21carloader.c -luser32 -lpsapi`
+  - `gcc -O2 -Wall -Wextra -shared -static -s -o <car>.dll s21car_switch.c`
+- `src/builder/`: `s21build.exe`, in Rust: `cargo build --release --locked`. It includes a copy of [vicerpf-core](https://github.com/0x000NULL/vicerpf) 0.2.1 (MIT) with the changes s21carloader needs (adding entries to an archive).
+
+No game data or key is in the source: the keys are read from the player's own game program while it runs.
+
 ---
 
 ## Français
@@ -169,6 +179,16 @@ Supprime `mods\s21carloader.dll`, le dossier `mods\s21carloader`, et pour chaque
 ### Pour les créateurs de voitures
 
 Une voiture, c'est un interrupteur `<voiture>.dll` (une DLL vide) et un dossier `<voiture>\` qui contient `s21car.json` et les fichiers de la voiture : modèles, fiches, sa part des listes communes, et des retouches de textures si besoin. Les fichiers qui partent d'un fichier du jeu ne contiennent que les changements (`S21DIFF1`, `S21PTCH1`). Le chargeur les reconstruit à partir du jeu du joueur, donc un paquet de voiture ne contient jamais les données du jeu.
+
+### Compiler soi-même
+
+Le code est dans [`src/`](src) :
+- `src/loader/` : `s21carloader.dll` et l'interrupteur de chaque voiture, en C. À compiler avec GCC MinGW-w64 :
+  - `gcc -O2 -Wall -Wextra -shared -static -o s21carloader.dll s21carloader.c -luser32 -lpsapi`
+  - `gcc -O2 -Wall -Wextra -shared -static -s -o <voiture>.dll s21car_switch.c`
+- `src/builder/` : `s21build.exe`, en Rust : `cargo build --release --locked`. Il contient une copie de [vicerpf-core](https://github.com/0x000NULL/vicerpf) 0.2.1 (MIT), avec les changements dont s21carloader a besoin (ajouter des entrées à une archive).
+
+Le code ne contient aucune donnée du jeu ni aucune clé : les clés sont lues dans le programme du jeu du joueur, pendant qu'il tourne.
 
 ---
 
