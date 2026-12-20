@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/download/s21carloader-v1.2/s21carloader-1.2.zip"><img src="assets/btn_download.png" height="44" alt="Download s21carloader"></a>
+  <a href="../../releases/download/s21carloader-v1.3/s21carloader-1.3.zip"><img src="assets/btn_download.png" height="44" alt="Download s21carloader"></a>
 </p>
 <p align="center">
   <a href="#install"><img src="assets/btn_install_en.png" height="44" alt="How to install"></a>
@@ -79,7 +79,7 @@ Chaque voiture a besoin de la dernière version de **s21carloader** : extrais le
 
 ### Install
 
-1. Download **`s21carloader-1.2.zip`** from the [Releases](../../releases) page.
+1. Download **`s21carloader-1.3.zip`** from the [Releases](../../releases) page.
 2. Extract it into your launcher's folder, so that its `mods` folder merges with the launcher's `mods` folder:
    ```
    <launcher>\mods\s21carloader.dll
@@ -100,14 +100,14 @@ Chaque voiture a besoin de la dernière version de **s21carloader** : extrais le
 > └── <launcher>\
 >     └── mods\
 > ```
-> Otherwise it stops with **`s21build: the game's folder is not found: write game=<folder> in s21carloader.ini`**. Then:
+> Otherwise it stops with **`s21build: the game's folder is not found`**. Then:
 > 1. Find the folder that holds **`game_scarlett_master.exe`**.
-> 2. Create the file **`<launcher>\mods\s21carloader\s21carloader.ini`** with this line, your own path, **no quotes**, the folder only (not the .exe):
+> 2. Create the file **`<launcher>\mods\s21carloader\s21carloader.ini`** with this line and your own path:
 >    ```
 >    game=D:\path\to\your\game
 >    ```
-> 3. Check that the file is really named `s21carloader.ini` and not `s21carloader.ini.txt` (Explorer: *View > Show > File name extensions*).
-> 4. Save it as **UTF-8** (Notepad's default). If it is still not found, leave the first line empty and put the `game=` line on the second line.
+>    Since 1.3, quotes, the path of `game_scarlett_master.exe` itself, a hidden `.txt` extension and any Notepad encoding are all accepted.
+> 3. If it is still not found, open `mods\s21carloader\s21build_sortie.txt`: it lists every folder that was tried and why it was not the right one.
 >
 > If your folders already look like the picture above, you need no `.ini` file.
 
@@ -160,7 +160,7 @@ No game data or key is in the source: the keys are read from the player's own ga
 
 ### Installation
 
-1. Télécharge **`s21carloader-1.2.zip`** depuis la page [Releases](../../releases).
+1. Télécharge **`s21carloader-1.3.zip`** depuis la page [Releases](../../releases).
 2. Extrais-le dans le dossier de ton launcher, pour que son dossier `mods` se fonde avec le dossier `mods` du launcher :
    ```
    <launcher>\mods\s21carloader.dll
@@ -181,14 +181,14 @@ No game data or key is in the source: the keys are read from the player's own ga
 > └── <launcher>\
 >     └── mods\
 > ```
-> Sinon il s'arrête avec **`s21build: the game's folder is not found: write game=<folder> in s21carloader.ini`**. Dans ce cas :
+> Sinon il s'arrête avec **`s21build: the game's folder is not found`**. Dans ce cas :
 > 1. Trouve le dossier qui contient **`game_scarlett_master.exe`**.
-> 2. Crée le fichier **`<launcher>\mods\s21carloader\s21carloader.ini`** avec cette ligne, ton propre chemin, **sans guillemets**, le dossier seulement (pas le .exe) :
+> 2. Crée le fichier **`<launcher>\mods\s21carloader\s21carloader.ini`** avec cette ligne et ton propre chemin :
 >    ```
 >    game=D:\chemin\vers\ton\jeu
 >    ```
-> 3. Vérifie que le fichier s'appelle bien `s21carloader.ini` et pas `s21carloader.ini.txt` (Explorateur : *Affichage > Afficher > Extensions de noms de fichiers*).
-> 4. Enregistre-le en **UTF-8** (le choix par défaut du Bloc-notes). S'il n'est toujours pas trouvé, laisse la première ligne vide et mets la ligne `game=` sur la deuxième.
+>    Depuis la 1.3, les guillemets, le chemin de `game_scarlett_master.exe` lui-même, une extension `.txt` cachée et tous les encodages du Bloc-notes sont acceptés.
+> 3. S'il n'est toujours pas trouvé, ouvre `mods\s21carloader\s21build_sortie.txt` : il liste chaque dossier essayé et pourquoi ce n'était pas le bon.
 >
 > Si tes dossiers sont déjà rangés comme sur le schéma, tu n'as besoin d'aucun fichier `.ini`.
 
