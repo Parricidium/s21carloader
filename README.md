@@ -27,25 +27,28 @@ Chaque voiture a besoin de la dernière version de **s21carloader** : extrais le
     <td width="33%" align="center" valign="top">
       <img src="assets/cars/205evo2_front.jpg" alt="Peugeot 205 Turbo 16 Evo 2"><br>
       <b>Peugeot 205 Turbo 16 Evo 2</b><br>
-      <code>205evo2</code><br><br>
+      <code>205evo2</code><br>
+      Menyoo: <code>0xC096617F4AA27449</code><br><br>
       <a href="../../releases/download/205evo2-v1.0/205evo2-1.0.zip"><img src="assets/btn_car_download.png" height="36" alt="Download the 205"></a>
     </td>
     <td width="33%" align="center" valign="top">
       <img src="assets/cars/deltas4_front.jpg" alt="Lancia Delta S4"><br>
       <b>Lancia Delta S4</b><br>
-      <code>deltas4</code><br><br>
+      <code>deltas4</code><br>
+      Menyoo: <code>0x1F9A11715763C3BA</code><br><br>
       <a href="../../releases/download/deltas4-v1.0/deltas4-1.0.zip"><img src="assets/btn_car_download.png" height="36" alt="Download the Delta S4"></a>
     </td>
     <td width="33%" align="center" valign="top">
       <img src="assets/cars/golfgti_front.jpg" alt="Volkswagen Golf GTI 1983"><br>
       <b>Volkswagen Golf GTI 1983</b><br>
-      <code>golfgti</code><br><br>
+      <code>golfgti</code><br>
+      Menyoo: <code>0xFDD573AB679C0CC6</code><br><br>
       <a href="../../releases/download/golfgti-v1.1/golfgti-1.1.zip"><img src="assets/btn_car_download.png" height="36" alt="Download the Golf"></a>
     </td>
   </tr>
 </table>
 
-<p align="center"><sub>Spawn name in your trainer / Nom à taper dans ton trainer : the code under each car / le code sous chaque voiture.</sub></p>
+<p align="center"><sub>In Menyoo, spawn the car with its Menyoo code (0x...) under each car / Dans Menyoo, fais apparaître la voiture avec son code Menyoo (0x...) sous chaque voiture.</sub></p>
 
 <details>
   <summary>More pictures / Plus d'images</summary>
