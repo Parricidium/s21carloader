@@ -29,21 +29,21 @@ Chaque voiture a besoin de la dernière version de **s21carloader** : extrais le
       <b>Peugeot 205 Turbo 16 Evo 2</b><br>
       <code>205evo2</code><br>
       Menyoo: <code>0xC096617F4AA27449</code><br><br>
-      <a href="../../releases/download/205evo2-v1.0/205evo2-1.0.zip"><img src="assets/btn_car_download.png" height="36" alt="Download the 205"></a>
+      <a href="../../releases/download/205evo2-v1.1/205evo2-1.1.zip"><img src="assets/btn_car_download.png" height="36" alt="Download the 205"></a>
     </td>
     <td width="33%" align="center" valign="top">
       <img src="assets/cars/deltas4_front.jpg" alt="Lancia Delta S4"><br>
       <b>Lancia Delta S4</b><br>
       <code>deltas4</code><br>
       Menyoo: <code>0x1F9A11715763C3BA</code><br><br>
-      <a href="../../releases/download/deltas4-v1.0/deltas4-1.0.zip"><img src="assets/btn_car_download.png" height="36" alt="Download the Delta S4"></a>
+      <a href="../../releases/download/deltas4-v1.1/deltas4-1.1.zip"><img src="assets/btn_car_download.png" height="36" alt="Download the Delta S4"></a>
     </td>
     <td width="33%" align="center" valign="top">
       <img src="assets/cars/golfgti_front.jpg" alt="Volkswagen Golf GTI 1983"><br>
       <b>Volkswagen Golf GTI 1983</b><br>
       <code>golfgti</code><br>
       Menyoo: <code>0xFDD573AB679C0CC6</code><br><br>
-      <a href="../../releases/download/golfgti-v1.1/golfgti-1.1.zip"><img src="assets/btn_car_download.png" height="36" alt="Download the Golf"></a>
+      <a href="../../releases/download/golfgti-v1.2/golfgti-1.2.zip"><img src="assets/btn_car_download.png" height="36" alt="Download the Golf"></a>
     </td>
   </tr>
 </table>
@@ -75,7 +75,7 @@ Chaque voiture a besoin de la dernière version de **s21carloader** : extrais le
 
 - The **Vodka** or **LarpMoreBetter** launcher.
 - Game build **1.0.2.1**, the build it was made and tested on. On another build, the loader leaves the files as they are and writes the reason in its log.
-- A trainer that spawns vehicles by model name, for example Menyoo.
+- A trainer that spawns vehicles, for example Menyoo (it spawns a car by its Menyoo code, 0x...).
 
 ### Install
 
@@ -100,7 +100,7 @@ game=D:\path\to\your\game
 ### Use
 
 - **Enable or disable a car**: in the launcher's *Mods* tab, switch `<car>.dll` on or off.
-- **Spawn a car**: use your trainer with the car's spawn name (listed in [Cars](#cars--voitures)).
+- **Spawn a car**: in Menyoo, run the car's script (each car's zip puts one in `menyooStuff\scripts\`), or spawn it with its Menyoo code (0x..., listed in [Cars](#cars--voitures)).
 - ⚠️ **Before you disable a car that you own in the game** (bought, or parked in a garage), sell it or get rid of it, then save. Otherwise loading ends on a black screen, because the save asks for a car that is no longer there. To recover, switch the car back on.
 
 ### Logs
@@ -142,7 +142,7 @@ No game data or key is in the source: the keys are read from the player's own ga
 
 - Le launcher **Vodka** ou **LarpMoreBetter**.
 - La version **1.0.2.1** du jeu, celle sur laquelle il a été fait et testé. Sur une autre version, le chargeur laisse les fichiers tels quels et écrit pourquoi dans son journal.
-- Un trainer qui fait apparaître un véhicule par son nom de modèle, par exemple Menyoo.
+- Un trainer qui fait apparaître un véhicule, par exemple Menyoo (il fait apparaître une voiture par son code Menyoo, 0x...).
 
 ### Installation
 
@@ -167,7 +167,7 @@ game=D:\chemin\vers\ton\jeu
 ### Utilisation
 
 - **Activer ou couper une voiture** : dans l'onglet *Mods* du launcher, active ou désactive `<voiture>.dll`.
-- **Faire apparaître une voiture** : utilise ton trainer avec le nom de la voiture (indiqué dans [Voitures](#cars--voitures)).
+- **Faire apparaître une voiture** : dans Menyoo, lance le script de la voiture (le zip de chaque voiture en met un dans `menyooStuff\scripts\`), ou fais-la apparaître avec son code Menyoo (0x..., indiqué dans [Voitures](#cars--voitures)).
 - ⚠️ **Avant de couper une voiture que tu possèdes dans le jeu** (achetée, ou garée dans un garage), vends-la ou débarrasse-t'en, puis sauvegarde. Sinon le chargement finit sur un écran noir, parce que la sauvegarde réclame une voiture qui n'est plus là. Pour t'en sortir, rallume la voiture.
 
 ### Journaux
