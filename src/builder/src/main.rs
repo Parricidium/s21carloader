@@ -21,7 +21,7 @@ use vicerpf_core::{exe::Exe, rpf::{Archive, Source}, write::{graft, needs, Graft
 mod reg;
 mod vc;
 
-const VERSION: &str = "s21build 5";
+const VERSION: &str = "s21build 6";
 const PACKS: &str = "packs.rpf";
 const SHEETS: u64 = 0x323d_f7ea_46ec_4c21; // nested archive of the cars' sheets
 const MERGED: u64 = 0x6c51_5f36_5f7b_df08; // lights_and_vehicleinfo
@@ -248,20 +248,67 @@ fn get(exe: &Exe, game: &Path, file: &str, arch: u64, name: u64) -> Result<Vec<u
     ar.read(exe, l.first().with_context(|| format!("{file}: no entry {name:016x}"))?)
 }
 
-fn find_game(mods: &Path) -> Option<PathBuf> {
-    if let Ok(t) = std::fs::read_to_string(mods.join("s21carloader").join("s21carloader.ini")) {
-        for l in t.lines() {
-            if let Some(v) = l.trim().strip_prefix("game=") { let p = PathBuf::from(v.trim()); if p.join("game_scarlett_master.exe").is_file() { return Some(p) } }
-        }
+/// text of a small settings file: UTF-8 (with or without its mark) or UTF-16 as Notepad may save it
+fn read_text(p: &Path) -> Option<String> {
+    let b = std::fs::read(p).ok()?;
+    let u16s = |be: bool| -> String {
+        let w: Vec<u16> = b[2..].chunks_exact(2).map(|c| if be { u16::from_be_bytes([c[0], c[1]]) } else { u16::from_le_bytes([c[0], c[1]]) }).collect();
+        String::from_utf16_lossy(&w)
+    };
+    Some(if b.starts_with(&[0xff, 0xfe]) { u16s(false) }
+         else if b.starts_with(&[0xfe, 0xff]) { u16s(true) }
+         else if b.starts_with(&[0xef, 0xbb, 0xbf]) { String::from_utf8_lossy(&b[3..]).into_owned() }
+         else { String::from_utf8_lossy(&b).into_owned() })
+}
+
+/// the folders a `game=` value may mean: the folder itself, the folder of a given .exe, its `game` subfolder
+fn game_candidates(v: &str) -> Vec<PathBuf> {
+    let v = v.trim().trim_matches(|c: char| c == '"' || c == '\'' || c == '\u{201c}' || c == '\u{201d}' || c.is_whitespace() || c == '\u{feff}');
+    let p = PathBuf::from(v);
+    let mut out = vec![];
+    if p.extension().map_or(false, |e| e.eq_ignore_ascii_case("exe")) || p.is_file() {
+        if let Some(d) = p.parent() { out.push(d.to_path_buf()) }
     }
+    out.push(p.clone());
+    out.push(p.join("game"));
+    out
+}
+
+fn is_game(p: &Path) -> bool { p.join("game_scarlett_master.exe").is_file() }
+
+/// the game's folder, or an error saying what was read and every folder that was tried
+fn find_game(mods: &Path) -> Result<PathBuf> {
+    let mut report = vec![];
+    let dir = mods.join("s21carloader");
+    let mut seen_ini = false;
+    for name in ["s21carloader.ini", "s21carloader.ini.txt"] {
+        let ini = dir.join(name);
+        let Some(t) = read_text(&ini) else { continue };
+        seen_ini = true;
+        let mut lines = 0;
+        for l in t.lines() {
+            let l = l.trim().trim_start_matches('\u{feff}');
+            let Some((k, v)) = l.split_once('=') else { continue };
+            if !k.trim().eq_ignore_ascii_case("game") { continue }
+            lines += 1;
+            for c in game_candidates(v) {
+                if is_game(&c) { return Ok(c) }
+                report.push(format!("  {} (from {name}): no game_scarlett_master.exe there", c.display()));
+            }
+        }
+        if lines == 0 { report.push(format!("  {}: no line game=<folder> in it", ini.display())) }
+    }
+    if !seen_ini { report.push(format!("  {}: no such file", dir.join("s21carloader.ini").display())) }
     // the launcher's folder sits beside the game's folder: <...>\<launcher>\mods and <...>\game
     let mut d = mods.parent();
     while let Some(x) = d {
         let g = x.join("game");
-        if g.join("game_scarlett_master.exe").is_file() { return Some(g) }
+        if is_game(&g) { return Ok(g) }
+        report.push(format!("  {}: no game_scarlett_master.exe there", g.display()));
         d = x.parent();
     }
-    None
+    bail!("the game's folder is not found. Write the folder that holds game_scarlett_master.exe in {} as game=<folder>. Tried:\n{}",
+          dir.join("s21carloader.ini").display(), report.join("\n"))
 }
 
 fn main() {
@@ -298,7 +345,7 @@ fn run() -> Result<()> {
         }
     }
     let mods = PathBuf::from(a.first().context("usage: s21build [--force] [--cars a,b] [--out dir] <mods folder> [<game folder>]")?);
-    let game = match a.get(1) { Some(g) => PathBuf::from(g), None => find_game(&mods).context("the game's folder is not found: write game=<folder> in s21carloader.ini")? };
+    let game = match a.get(1) { Some(g) => PathBuf::from(g), None => find_game(&mods)? };
     let home = mods.join("s21carloader");
     let cache = out_dir.unwrap_or_else(|| home.join("cache"));
     let shared_dir = home.join("shared");

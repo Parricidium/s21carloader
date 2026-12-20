@@ -36,6 +36,8 @@
 | zlib-rs 0.6.9 | Zlib |
 | zmij 1.0.23 | MIT |
 
+`s21build.exe` 1.3 and later are built with the Rust `x86_64-pc-windows-gnu` toolchain, which links into the program the MinGW-w64 runtime (mostly public domain, parts under the Zope Public License 2.1) and the GCC runtime library (GPL-3.0 with the GCC Runtime Library Exception, which needs no notice). Earlier versions were built with the MSVC toolchain.
+
 ## vicerpf-core
 
 ```
