@@ -26,7 +26,7 @@ Add-on car loader for the **Vodka** and **LarpMoreBetter** launchers.
 
 ### Install
 
-1. Download **`s21carloader-1.0.zip`** from the [Releases](../../releases) page.
+1. Download **`s21carloader-1.1.zip`** from the [Releases](../../releases) page.
 2. Extract it into your launcher's folder, so that its `mods` folder merges with the launcher's `mods` folder:
    ```
    <launcher>\mods\s21carloader.dll
@@ -83,7 +83,7 @@ A car is a switch `<car>.dll` (an empty DLL) and a folder `<car>\` holding `s21c
 
 ### Installation
 
-1. Télécharge **`s21carloader-1.0.zip`** depuis la page [Releases](../../releases).
+1. Télécharge **`s21carloader-1.1.zip`** depuis la page [Releases](../../releases).
 2. Extrais-le dans le dossier de ton launcher, pour que son dossier `mods` se fonde avec le dossier `mods` du launcher :
    ```
    <launcher>\mods\s21carloader.dll
@@ -124,12 +124,26 @@ Une voiture, c'est un interrupteur `<voiture>.dll` (une DLL vide) et un dossier 
 
 ## Cars / Voitures
 
-Each car needs **s21carloader**. Extract the car's zip into the launcher's folder, like the loader.
-Chaque voiture a besoin de **s21carloader**. Extrais le zip de la voiture dans le dossier du launcher, comme le chargeur.
+Each car needs the latest **s21carloader**. Extract the car's zip into the launcher's folder, like the loader.
+Chaque voiture a besoin de la dernière version de **s21carloader**. Extrais le zip de la voiture dans le dossier du launcher, comme le chargeur.
 
-| Car / Voiture | Spawn name / Nom | Download / Téléchargement |
-|---|---|---|
-| Volkswagen Golf GTI 1983 | `golfgti` | [golfgti-1.0.zip](../../releases/download/golfgti-v1.0/golfgti-1.0.zip) |
+### Peugeot 205 Turbo 16 Evo 2
+
+<p>
+  <img src="assets/cars/205evo2_front.jpg" width="49%" alt="Peugeot 205 Turbo 16, front">
+  <img src="assets/cars/205evo2_rear.jpg" width="49%" alt="Peugeot 205 Turbo 16, rear">
+</p>
+
+Spawn name / Nom : `205evo2` · Download / Téléchargement : **[205evo2-1.0.zip](../../releases/download/205evo2-v1.0/205evo2-1.0.zip)**
+
+### Volkswagen Golf GTI 1983
+
+<p>
+  <img src="assets/cars/golfgti_front.jpg" width="49%" alt="Volkswagen Golf GTI, front">
+  <img src="assets/cars/golfgti_rear.jpg" width="49%" alt="Volkswagen Golf GTI, rear">
+</p>
+
+Spawn name / Nom : `golfgti` · Download / Téléchargement : **[golfgti-1.0.zip](../../releases/download/golfgti-v1.0/golfgti-1.0.zip)**
 
 ---
 
