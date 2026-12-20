@@ -92,10 +92,24 @@ Chaque voiture a besoin de la dernière version de **s21carloader** : extrais le
    ```
 4. Start the game through the launcher. The first start takes about 10 seconds longer.
 
-**Game folder.** The loader looks for the game folder next to the launcher's folder: a folder named `game` holding `game_scarlett_master.exe`. If your layout is different, create `mods\s21carloader\s21carloader.ini` with this line:
-```
-game=D:\path\to\your\game
-```
+> [!IMPORTANT]
+> **Game folder.** The loader finds the game by itself only if your folders look like this (folder names can differ, except `game`):
+> ```
+> Grand Theft Auto VI\
+> ├── game\           <- holds game_scarlett_master.exe
+> └── <launcher>\
+>     └── mods\
+> ```
+> Otherwise it stops with **`s21build: the game's folder is not found: write game=<folder> in s21carloader.ini`**. Then:
+> 1. Find the folder that holds **`game_scarlett_master.exe`**.
+> 2. Create the file **`<launcher>\mods\s21carloader\s21carloader.ini`** with this line, your own path, **no quotes**, the folder only (not the .exe):
+>    ```
+>    game=D:\path\to\your\game
+>    ```
+> 3. Check that the file is really named `s21carloader.ini` and not `s21carloader.ini.txt` (Explorer: *View > Show > File name extensions*).
+> 4. Save it as **UTF-8** (Notepad's default). If it is still not found, leave the first line empty and put the `game=` line on the second line.
+>
+> If your folders already look like the picture above, you need no `.ini` file.
 
 ### Use
 
@@ -159,10 +173,24 @@ No game data or key is in the source: the keys are read from the player's own ga
    ```
 4. Lance le jeu par le launcher. Le premier lancement prend environ 10 secondes de plus.
 
-**Dossier du jeu.** Le chargeur cherche le dossier du jeu à côté de celui du launcher : un dossier nommé `game` qui contient `game_scarlett_master.exe`. Si ton installation est rangée autrement, crée `mods\s21carloader\s21carloader.ini` avec cette ligne :
-```
-game=D:\chemin\vers\ton\jeu
-```
+> [!IMPORTANT]
+> **Dossier du jeu.** Le chargeur ne trouve le jeu tout seul que si tes dossiers sont rangés comme ça (les noms peuvent changer, sauf `game`) :
+> ```
+> Grand Theft Auto VI\
+> ├── game\           <- contient game_scarlett_master.exe
+> └── <launcher>\
+>     └── mods\
+> ```
+> Sinon il s'arrête avec **`s21build: the game's folder is not found: write game=<folder> in s21carloader.ini`**. Dans ce cas :
+> 1. Trouve le dossier qui contient **`game_scarlett_master.exe`**.
+> 2. Crée le fichier **`<launcher>\mods\s21carloader\s21carloader.ini`** avec cette ligne, ton propre chemin, **sans guillemets**, le dossier seulement (pas le .exe) :
+>    ```
+>    game=D:\chemin\vers\ton\jeu
+>    ```
+> 3. Vérifie que le fichier s'appelle bien `s21carloader.ini` et pas `s21carloader.ini.txt` (Explorateur : *Affichage > Afficher > Extensions de noms de fichiers*).
+> 4. Enregistre-le en **UTF-8** (le choix par défaut du Bloc-notes). S'il n'est toujours pas trouvé, laisse la première ligne vide et mets la ligne `game=` sur la deuxième.
+>
+> Si tes dossiers sont déjà rangés comme sur le schéma, tu n'as besoin d'aucun fichier `.ini`.
 
 ### Utilisation
 
