@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/download/s21carloader-v1.1/s21carloader-1.1.zip"><img src="assets/btn_download.png" height="44" alt="Download s21carloader"></a>
+  <a href="../../releases/download/s21carloader-v1.2/s21carloader-1.2.zip"><img src="assets/btn_download.png" height="44" alt="Download s21carloader"></a>
 </p>
 <p align="center">
   <a href="#install"><img src="assets/btn_install_en.png" height="44" alt="How to install"></a>
@@ -24,26 +24,35 @@ Chaque voiture a besoin de la dernière version de **s21carloader** : extrais le
 
 <table>
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <img src="assets/cars/205evo2_front.jpg" alt="Peugeot 205 Turbo 16 Evo 2"><br>
       <b>Peugeot 205 Turbo 16 Evo 2</b><br>
-      Spawn name / Nom : <code>205evo2</code><br><br>
-      <a href="../../releases/download/205evo2-v1.0/205evo2-1.0.zip"><img src="assets/btn_car_download.png" height="40" alt="Download the 205"></a>
+      <code>205evo2</code><br><br>
+      <a href="../../releases/download/205evo2-v1.0/205evo2-1.0.zip"><img src="assets/btn_car_download.png" height="36" alt="Download the 205"></a>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
+      <img src="assets/cars/deltas4_front.jpg" alt="Lancia Delta S4"><br>
+      <b>Lancia Delta S4</b><br>
+      <code>deltas4</code><br><br>
+      <a href="../../releases/download/deltas4-v1.0/deltas4-1.0.zip"><img src="assets/btn_car_download.png" height="36" alt="Download the Delta S4"></a>
+    </td>
+    <td width="33%" align="center" valign="top">
       <img src="assets/cars/golfgti_front.jpg" alt="Volkswagen Golf GTI 1983"><br>
       <b>Volkswagen Golf GTI 1983</b><br>
-      Spawn name / Nom : <code>golfgti</code><br><br>
-      <a href="../../releases/download/golfgti-v1.0/golfgti-1.0.zip"><img src="assets/btn_car_download.png" height="40" alt="Download the Golf"></a>
+      <code>golfgti</code><br><br>
+      <a href="../../releases/download/golfgti-v1.1/golfgti-1.1.zip"><img src="assets/btn_car_download.png" height="36" alt="Download the Golf"></a>
     </td>
   </tr>
 </table>
 
+<p align="center"><sub>Spawn name in your trainer / Nom à taper dans ton trainer : the code under each car / le code sous chaque voiture.</sub></p>
+
 <details>
   <summary>More pictures / Plus d'images</summary>
   <p align="center">
-    <img src="assets/cars/205evo2_rear.jpg" width="49%" alt="Peugeot 205 Turbo 16, rear">
-    <img src="assets/cars/golfgti_rear.jpg" width="49%" alt="Volkswagen Golf GTI, rear">
+    <img src="assets/cars/205evo2_rear.jpg" width="32%" alt="Peugeot 205 Turbo 16, rear">
+    <img src="assets/cars/deltas4_rear.jpg" width="32%" alt="Lancia Delta S4, rear">
+    <img src="assets/cars/golfgti_rear.jpg" width="32%" alt="Volkswagen Golf GTI, rear">
   </p>
 </details>
 
@@ -67,7 +76,7 @@ Chaque voiture a besoin de la dernière version de **s21carloader** : extrais le
 
 ### Install
 
-1. Download **`s21carloader-1.1.zip`** from the [Releases](../../releases) page.
+1. Download **`s21carloader-1.2.zip`** from the [Releases](../../releases) page.
 2. Extract it into your launcher's folder, so that its `mods` folder merges with the launcher's `mods` folder:
    ```
    <launcher>\mods\s21carloader.dll
@@ -124,7 +133,7 @@ A car is a switch `<car>.dll` (an empty DLL) and a folder `<car>\` holding `s21c
 
 ### Installation
 
-1. Télécharge **`s21carloader-1.1.zip`** depuis la page [Releases](../../releases).
+1. Télécharge **`s21carloader-1.2.zip`** depuis la page [Releases](../../releases).
 2. Extrais-le dans le dossier de ton launcher, pour que son dossier `mods` se fonde avec le dossier `mods` du launcher :
    ```
    <launcher>\mods\s21carloader.dll
